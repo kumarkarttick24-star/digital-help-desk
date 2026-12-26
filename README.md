@@ -51,4 +51,6 @@ Please use the GitHub Issues section to report bugs or suggest improvements.
 
 ## License
 
-A license has not yet been specified for this repository.
+This project is licensed under the [MIT License](LICENSE).
+
+You are free to use, modify, and distribute this software in accordance with the terms and conditions of the MIT License.
